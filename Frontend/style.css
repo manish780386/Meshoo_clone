@@ -1,0 +1,883 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+
+.headername{
+    position: sticky;
+    top: 0;
+    background: #fff;
+    z-index: 1000;
+}
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    font-size: 18px;
+    width: 100%;
+}
+input{
+    width: 520px;
+    padding: 8px 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.logo{
+    font-size: 30px;
+    font-weight: bold;
+    color: #ff5722;
+}
+.popular {
+    display: flex;
+    gap: 30px;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding: 12px 20px;
+    scroll-behavior: smooth;
+}
+
+.popular::-webkit-scrollbar {
+    height: 6px;
+}
+
+.popular::-webkit-scrollbar-thumb {
+    background: #d1d1d1;
+    border-radius: 10px;
+}
+
+.popular p {
+    background: #fff;
+    padding: 10px 16px;
+    border-radius: 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.popular p:hover {
+    background: #ff4d79;
+    color: #fff;
+}
+.popular a:active p {
+  transform: scale(0.95);
+  transition: 0.1s;
+}
+
+.popular a{
+  text-decoration: none;
+  
+  -webkit-tap-highlight-color: transparent; /* mobile blue highlight off */
+  scroll-behavior: smooth;
+
+
+  
+}
+.main-image{
+    width: 100%;
+    margin-top: 20px;
+}
+.shopbtn{
+    position: absolute;
+    top: 60%;
+    left: 80%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    font-size: 18px;
+}
+.shopbutton{
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #ff4d79;
+    background: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+}
+.section2{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px 20px;
+    border: 2px solid black;
+    border-radius: 20px;
+}
+.section2 p{
+    text-align: center;
+    font-size: 16px;
+    padding: 10px 0px;
+    border: 1px solid;
+    border-radius: 20px;
+    transition: all 0.3s;
+    background: #ff4d79;
+}
+.section3{
+    display: flex;
+    gap: 15px;
+    overflow-x: scroll;
+    margin-top: 50px;
+    padding: 10px 20px;
+}
+.section3::-webkit-scrollbar {
+    height: 6px;
+}
+.section3::-webkit-scrollbar-thumb {
+    background: #d1d1d1;
+    border-radius: 10px;
+}
+.section3 div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+.section4{
+    position: relative;
+}
+
+.section4 img{
+    width: 100%;
+    margin-top: 30px;
+    display: block;
+}
+
+
+.collectiondiv{
+    position: absolute;
+    top: 50%;
+    right: 5%;          
+    transform: translateY(-50%);
+    
+    display: flex;
+    gap: 15px;   }       
+
+.collectiondiv div img{
+    width: 100px;       
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+.shopbtn2{
+    position: absolute;
+    top: 80%;
+    left: 25%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    font-size: 18px;
+}
+.shopbutton2{
+     margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #ff4d79;
+    background: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+    border: 1px solid #ff4d79;
+}
+.section5header{
+    font-size: 24px;
+    font-weight: bold;
+   display: flex;
+   
+   align-items: center;
+   margin-top: 20px;
+}
+.section5{
+    display: flex;
+    gap: 20px;
+    overflow-x: scroll;
+    margin-top: 10px;
+    padding-left: 20%;
+    width: 80%;
+}
+.section5::-webkit-scrollbar {
+    height: 6px;
+}
+
+.section5::-webkit-scrollbar-thumb {
+    background: #d1d1d1;
+    border-radius: 10px;
+}
+.section5 img{
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+/* Marquee Styles */
+
+
+.section6{
+    margin-top: 40px;
+    padding: 0 20px;
+}
+.marquee {
+    width: 100%;
+    overflow: hidden;
+    background: #f5f5f5;
+    padding: 10px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.marquee-content {
+    display: flex;
+    gap: 30px;
+    animation: marqueeAnimation 1s linear infinite;
+}
+.marquee-content img {
+    width: 150px;
+    height: auto;
+    border-radius: 15px;
+    padding: 4px;
+
+    /* Stylish Gradient Border */
+    background: linear-gradient(45deg, #ff00cc, #3333ff, #00eaff);
+    background-size: 300% 300%;
+    animation: gradientBorder 4s ease infinite;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Border Animation */
+@keyframes gradientBorder {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* =========================
+   CATEGORY SECTION LAYOUT
+   ========================= */
+
+#maincontainer {
+  display: flex;
+  gap: 25px;
+  padding: 25px;
+  background: linear-gradient(135deg, #f6f7fb, #ffffff);
+}
+
+/* LEFT CATEGORY PANEL */
+#maincontainerdiv {
+  width: 260px;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 18px 14px;
+  box-shadow: 0 8px 28px rgba(0,0,0,0.08);
+  height: calc(100vh - 120px);
+  overflow-y: auto;
+  position: sticky;
+  top: 90px;
+}
+
+/* Category Heading */
+#maincontainerdiv h1 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 14px;
+  text-align: center;
+  color: #ff4d79;
+}
+
+/* CATEGORY ITEM */
+.category {
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #333;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Hover */
+.category:hover {
+  background: linear-gradient(135deg, #ff4d79, #ff8fab);
+  color: #fff;
+  transform: translateX(6px);
+  box-shadow: 0 6px 18px rgba(255,77,121,0.35);
+}
+
+/* Active click */
+.category:active {
+  transform: scale(0.95);
+}
+
+/* Scrollbar clean */
+#maincontainerdiv::-webkit-scrollbar {
+  width: 6px;
+}
+#maincontainerdiv::-webkit-scrollbar-thumb {
+  background: #d1d1d1;
+  border-radius: 10px;
+}
+
+
+
+#mainconatiner2 {
+  flex: 1;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 8px 28px rgba(0,0,0,0.06);
+}
+
+/* Spacing between product sections (NO product styling) */
+#mainconatiner2 > div {
+  margin-bottom: 40px;
+}
+
+
+
+
+
+
+
+
+/* Section background   of home and kitchen api */
+section {
+  padding: 30px;
+  background: #f6f7fb;
+}
+
+/* Container Grid */
+#homeandkitchencontainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+/* Product Card */
+.product-item {
+  background: #fff;
+  border-radius: 14px;
+  padding: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.product-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+}
+
+/* Product Image */
+.product-item img {
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #f2f2f2;
+  padding: 8px;
+}
+
+/* Title */
+.product-item h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 10px 0 6px;
+  color: #222;
+}
+
+/* Description */
+.product-item p {
+  font-size: 14px;
+  color: #666;
+  margin: 4px 0;
+}
+
+/* Price Row */
+.product-item p:last-child {
+  margin-top: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #000;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* MRP */
+.product-item .mrp {
+  text-decoration: line-through;
+  color: #888;
+  font-size: 14px;
+  font-weight: normal;
+}
+
+/* Discount Badge */
+.product-item .discount {
+  background: #e6fff1;
+  color: #0a9b52;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 6px;
+}
+
+
+
+/* Section background   of kurti api */
+
+
+
+
+
+#kurtiContainer {
+  margin-top: 25px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.kurti-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 14px;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.kurti-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.15);
+}
+
+.kurti-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  background: #f4f4f4;
+  border-radius: 10px;
+}
+
+.kurti-card h3 {
+  font-size: 16px;
+  margin: 10px 0 5px;
+}
+
+.desc {
+  font-size: 14px;
+  color: #666;
+}
+
+.price {
+  margin-top: 8px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.mrp {
+  margin-left: 6px;
+  text-decoration: line-through;
+  color: #888;
+  font-size: 14px;
+}
+
+.discount {
+  margin-left: 6px;
+  color: #0a9b52;
+  background: #e9fff3;
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.meta {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #555;
+}
+
+/* Section background   of saree and lehenga api */
+
+#sareeContainer {
+  margin-top: 25px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.saree-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+.saree-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.15);
+}
+
+.saree-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  background: #f3f3f3;
+  border-radius: 10px;
+}
+
+.saree-card h3 {
+  font-size: 16px;
+  margin: 10px 0 6px;
+  color: #222;
+}
+
+.desc {
+  font-size: 14px;
+  color: #666;
+}
+
+.price {
+  margin-top: 8px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.mrp {
+  margin-left: 6px;
+  font-size: 14px;
+  color: #888;
+  text-decoration: line-through;
+}
+
+.discount {
+  margin-left: 6px;
+  font-size: 12px;
+  color: #0a9b52;
+  background: #e8fff2;
+  padding: 2px 6px;
+  border-radius: 6px;
+}
+
+.meta {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #555;
+}
+
+/* Section background   of western  api */
+
+#westernContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 15px;
+}
+
+.western-card {
+  width: 230px;
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 8px;
+  background: #fff;
+  text-align: center;
+}
+
+.western-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.western-card h3 {
+  font-size: 15px;
+  margin: 8px 0 4px;
+}
+
+.western-card .desc {
+  font-size: 13px;
+  color: #555;
+}
+
+.western-card .price {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 6px 0;
+}
+
+.western-card .mrp {
+  font-size: 13px;
+  color: #999;
+  text-decoration: line-through;
+  margin-left: 5px;
+}
+
+.western-card .discount {
+  color: green;
+  font-size: 13px;
+  margin-left: 5px;
+}
+
+.western-card .meta {
+  font-size: 12px;
+  color: #444;
+  margin: 5px 0;
+}
+
+.western-card .sizes {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 5px;
+}
+
+.western-card .sizes span {
+  border: 1px solid #ccc;
+  padding: 3px 8px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+/* =====  mens wear Container ===== */
+#menscontainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* ===== Card ===== */
+.western-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.western-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* ===== Image ===== */
+.western-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* ===== Title ===== */
+.western-card h3 {
+  font-size: 16px;
+  margin: 10px 0 6px;
+  color: #222;
+}
+
+/* ===== Description ===== */
+.western-card .desc {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+/* ===== Price Section ===== */
+.western-card .price {
+  font-size: 16px;
+  font-weight: bold;
+  color: #111;
+  margin-bottom: 8px;
+}
+
+.western-card .price .mrp {
+  font-size: 13px;
+  color: #999;
+  text-decoration: line-through;
+  margin-left: 6px;
+}
+
+.western-card .price .discount {
+  font-size: 12px;
+  color: #0a8f08;
+  margin-left: 6px;
+}
+
+/* ===== Sizes ===== */
+.western-card .sizes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.western-card .sizes span {
+  padding: 4px 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 12px;
+  color: #333;
+}
+
+/* ===== Kids & Toy Container ===== */
+#kidstoycontainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 18px;
+  padding: 20px;
+  background: #fffaf3;
+}
+
+/* ===== Card ===== */
+.kids-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+
+.kids-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 10px 22px rgba(0,0,0,0.15);
+}
+
+/* ===== Image ===== */
+.kids-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 12px;
+  background: #f7f7f7;
+}
+
+/* ===== Title ===== */
+.kids-card h3 {
+  font-size: 15px;
+  margin: 10px 0 6px;
+  color: #333;
+  font-weight: 600;
+}
+
+/* ===== Description ===== */
+.kids-card .desc {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 8px;
+  min-height: 34px;
+}
+
+/* ===== Price ===== */
+.kids-card .price {
+  font-size: 16px;
+  font-weight: bold;
+  color: #111;
+}
+
+.kids-card .price .mrp {
+  font-size: 13px;
+  color: #999;
+  text-decoration: line-through;
+  margin-left: 6px;
+}
+
+.kids-card .price .discount {
+  font-size: 12px;
+  color: #e63946;
+  margin-left: 6px;
+  font-weight: 600;
+}
+
+
+
+/* Container for all beauty cards */
+#beautycontanier {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  background-color: #f8f8f8;
+}
+
+/* Individual product card */
+.beauty-card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Hover effect on card */
+.beauty-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Product image */
+.beauty-card img {
+  width: 100%;
+  max-height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+/* Product title */
+.beauty-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+/* Product description */
+.beauty-card .desc {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 10px;
+  min-height: 40px; /* Keep height consistent */
+}
+
+/* Product price section */
+.beauty-card .price {
+  font-size: 16px;
+  font-weight: 700;
+  color: #e53935;
+}
+
+/* MRP (crossed out) */
+.beauty-card .price .mrp {
+  text-decoration: line-through;
+  color: #999;
+  font-weight: 500;
+  margin-left: 8px;
+}
+
+/* Discount label */
+.beauty-card .price .discount {
+  color: #388e3c;
+  font-weight: 600;
+  margin-left: 8px;
+}
+
+
